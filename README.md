@@ -39,7 +39,7 @@ https://github.com/affaan-m/ECC/tree/main/skills/mysql-patterns
 直接编辑这个文件即可：
 
 ```dotenv
-MYSQL_HOST=10.21.122.207
+MYSQL_HOST=****
 MYSQL_PORT=3306
 MYSQL_USER=readonly_user
 MYSQL_PASSWORD=replace-with-local-secret
