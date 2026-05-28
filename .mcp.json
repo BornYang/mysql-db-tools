@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mysql-db-tools": {
+      "command": "/bin/sh",
+      "args": [
+        "-lc",
+        "node \"$HOME/plugins/mysql-db-tools/mcp-server/dist/index.js\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "mysql-db-tools",
+  "version": "0.1.0+codex.20260528065537",
+  "description": "Read-only MySQL 5.7 metadata and diagnostics tools for Codex.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MySQL DB Tools",
+    "shortDescription": "Inspect MySQL schemas, routines, views, and read-only query plans.",
+    "longDescription": "MySQL DB Tools exposes read-only MCP tools for MySQL 5.7 metadata, views, routines, EXPLAIN plans, and safe SELECT diagnostics.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "mysql",
+      "database",
+      "mcp"
+    ],
+    "defaultPrompt": "Use MySQL DB Tools for read-only schema inspection, view diagnostics, routine lookup, and safe query analysis."
+  },
+  "mcpServers": "./.mcp.json"
+}
